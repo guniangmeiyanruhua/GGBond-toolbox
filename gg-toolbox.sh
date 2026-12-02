@@ -340,7 +340,7 @@ MAIN_MENU=(
 )
 
 # 二级菜单（编号去掉前导零，显示时格式化为两位数）
-SUB_MENU[1]="1 更新系统|2 系统信息|3 修改root密码|4 root登录管理|5 修改SSH端口|6 修改时区|7 时间同步|8 切换v4V6|9 开放所有端口|10 更换系统源|11 DDdebian13|12 DDwindows|13 NAT鸡重装系统|14 修改语言|15 修改主机名|16 DNS优化|17 一键优化✨|18 VPS重启"
+SUB_MENU[1]="1 更新系统|2 系统信息|3 修改root密码|4 root登录管理|5 修改SSH端口|6 切换v4V6|7 DDdebian13|8 修改主机名|9 DNS优化|10 VPS重启"
 SUB_MENU[2]="20 代理工具箱|21 FRP管理|22 EasyTier组网|23 ShellCrash|24 CFWARP|25 Tcpfit动态TCP调优|26 BBR+TCP智能调参|27 VlessReality|28 Snell|29 Shadowsocks|30 VlessEncryption|31 Hysteria2|32 Xray-Argo|33 AnyTLS|34 DDNS动态域名|35 流量监控"
 SUB_MENU[3]="42 NodeQuality|43 融合怪测试|44 YABS测试|45 网络质量体检|46 IP质量体检|47 硬盘质量体检|48 TcpQuality|49 简单回程测试|50 完整路由检测|51 流媒体解锁|52 三网测速|53 网络PING/DNS检测|54 检查25端口开放|55 网络工具箱"
 
@@ -477,19 +477,11 @@ execute_choice() {
         3) sudo passwd root ;;
         4) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/SSHDLGL.sh) ;;
         5) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/sshdk.sh) ;;
-        6) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/time.sh) ;;
-        7) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/systemdtimesyncd.sh) ;;
-        8) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/qhwl.sh) ;;
-        9) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/UFWFX.sh) ;;
-        10) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/huanyuan.sh) ;;
-        11) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/Debian13.sh) ;;
-        12) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/windowos.sh) ;;
-        13) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/DDnat.sh) ;;
-        14) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/xgyu.sh) ;;
-        15) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/home.sh) ;;
-        16) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/Mosdnsxos.sh) ;;
-        17) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/vpsupos.sh) ;;
-        18) sudo reboot ;;
+        6) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/qhwl.sh) ;;
+        7) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/Debian13.sh) ;;
+        8) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/home.sh) ;;
+        9) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/Mosdnsxos.sh) ;;
+        10) sudo reboot ;;
         20) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/PROXY/proxy.sh) ;;
         21) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/FRPos.sh) ;;
         22) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/PROXY/EasyTierx.sh) ;;
