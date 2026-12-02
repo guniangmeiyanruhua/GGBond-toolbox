@@ -331,7 +331,7 @@ while true; do
     echo -e "${ORANGE}╔══════════════════════╗${RESET}"
     echo -e "${ORANGE}      面板管理类        ${RESET}"
     echo -e "${ORANGE}╚══════════════════════╝${RESET}"
-    echo -e "${YELLOW}[01] FLYX       转发+节点面板${RESET}"
+    echo -e "${YELLOW}[01] 3X-UI      Xray面板${RESET}"
     echo -e "${YELLOW}[02] S-UI       Singbox面板${RESET}"
     echo -e "${YELLOW}[03] Xboard     机场面板${RESET}"
     echo -e "${YELLOW}[04] PPanel     机场面板${RESET}"
@@ -354,7 +354,7 @@ while true; do
     read_submenu || return
 
     case "$sub" in
-        01) curl -L https://github.com/kure29/flyx/releases/latest/download/panel_install.sh -o panel_install.sh && chmod +x panel_install.sh && ./panel_install.sh ; pause_return ;;
+        01) bash <(curl -fsSL $(proxy_url "https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/3xuios.sh")) ; pause_return ;;
         02) bash <(curl -Ls https://s-ui.alireza0.dev/install.sh) ; pause_return ;;
         03) bash <(curl -fsSL $(proxy_url "https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/PROXY/Xboard.sh")) ;;
         04) bash <(curl -fsSL $(proxy_url "https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/PROXY/PPanel.sh")) ;;
