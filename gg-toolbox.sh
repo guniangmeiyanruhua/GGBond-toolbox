@@ -342,7 +342,7 @@ MAIN_MENU=(
 
 # 二级菜单（编号去掉前导零，显示时格式化为两位数）
 SUB_MENU[1]="1 更新系统|2 系统信息|3 修改root密码|4 root登录管理|5 修改SSH端口|6 切换v4V6|7 DDdebian13|8 修改主机名|9 DNS优化|10 VPS重启"
-SUB_MENU[2]="20 代理工具箱|21 FRP管理|22 EasyTier组网|23 ShellCrash|24 CFWARP|25 Tcpfit动态TCP调优|26 BBR+TCP智能调参|27 VlessReality|28 Snell|29 Shadowsocks|30 VlessEncryption|31 Hysteria2|32 Xray-Argo|33 AnyTLS|34 DDNS动态域名|35 流量监控"
+SUB_MENU[2]="20 代理工具箱|21 FRP管理|22 EasyTier组网|23 ShellCrash|24 CFWARP|25 Tcpfit动态TCP调优|26 VlessReality|27 Snell|28 Shadowsocks|29 VlessEncryption|30 Hysteria2|31 Xray-Argo|32 AnyTLS|33 DDNS动态域名|34 流量监控"
 SUB_MENU[3]="42 NodeQuality|43 融合怪测试|44 YABS测试|45 网络质量体检|46 IP质量体检|47 硬盘质量体检|48 TcpQuality|49 简单回程测试|50 完整路由检测|51 流媒体解锁|52 三网测速|53 网络PING/DNS检测|54 检查25端口开放|55 网络工具箱"
 SUB_MENU[4]="56 Docker管理|57 DockerCompose管理|58 DockerCompose备份恢复|59 DockerCompose自动更新"
 
@@ -493,21 +493,15 @@ execute_choice() {
             rm -f /etc/sysctl.d/99-bbr.conf /etc/sysctl.d/99-bbr.conf.bak_* /etc/sysctl.d/99-custom.conf
             bash <(curl -fsSL https://raw.githubusercontent.com/Kylin010/tcpfit/main/tcpfit.sh)
             ;;
-        26)
-            echo "正在清理其他TCP调优配置(99-tcpfit/99-nettune/99-custom)并停用tcpfit服务，避免与BBR调优互相覆盖..."
-            rm -f /etc/sysctl.d/99-tcpfit.conf /etc/sysctl.d/99-nettune.conf /etc/sysctl.d/99-custom.conf
-            systemctl disable --now tcpfit-qdisc.service tcpfit-initcwnd.service 2>/dev/null
-            bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/PROXY/BBR.sh)
-            ;;
-        27) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/XrayVLESS-Realityos.sh) ;;
-        28) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/Snellv6SSos.sh) ;;
-        29) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/SB-SS2022os.sh) ;;
-        30) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/XrayVLESS-Encryptionos.sh) ;;
-        31) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/SB-Hy2os.sh) ;;
-        32) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/PROXY/2go.sh) ;;
-        33) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/SB-AnyTLSos.sh) ;;
-        34) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/PROXY/DDNS.sh) ;;
-        35) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/vnstat.sh) ;;
+        26) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/XrayVLESS-Realityos.sh) ;;
+        27) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/Snellv6SSos.sh) ;;
+        28) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/SB-SS2022os.sh) ;;
+        29) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/XrayVLESS-Encryptionos.sh) ;;
+        30) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/SB-Hy2os.sh) ;;
+        31) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/PROXY/2go.sh) ;;
+        32) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/SB-AnyTLSos.sh) ;;
+        33) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/PROXY/DDNS.sh) ;;
+        34) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/vnstat.sh) ;;
         42) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/NodeQuality.sh) ;;
         43) curl -L https://gitlab.com/spiritysdx/za/-/raw/main/ecs.sh -o ecs.sh && chmod +x ecs.sh && bash ecs.sh ;;
         44) curl -sL https://yabs.sh | bash ;;
