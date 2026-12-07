@@ -341,7 +341,7 @@ MAIN_MENU=(
 )
 
 # 二级菜单（编号去掉前导零，显示时格式化为两位数）
-SUB_MENU[1]="1 更新系统|2 系统信息|3 修改root密码|4 root登录管理|5 修改SSH端口|6 切换v4V6|7 DDdebian13|8 修改主机名|9 DNS优化|10 VPS重启"
+SUB_MENU[1]="1 更新系统|2 系统信息|3 修改root密码|4 root登录管理|5 修改SSH端口|6 切换v4V6|7 DDdebian13|8 修改主机名|9 DNS优化|10 VPS重启|11 nori重装Debian13"
 SUB_MENU[2]="20 代理工具箱|21 FRP管理|22 EasyTier组网|23 ShellCrash|24 CFWARP|25 Tcpfit动态TCP调优|26 VlessReality|27 Snell|28 Shadowsocks|29 VlessEncryption|30 Hysteria2|31 Xray-Argo|32 AnyTLS|33 DDNS动态域名|34 流量监控"
 SUB_MENU[3]="42 NodeQuality|43 融合怪测试|44 YABS测试|45 网络质量体检|46 IP质量体检|47 硬盘质量体检|48 TcpQuality|49 简单回程测试|50 完整路由检测|51 流媒体解锁|52 三网测速|53 网络PING/DNS检测|54 检查25端口开放|55 网络工具箱"
 SUB_MENU[4]="56 Docker管理|57 DockerCompose管理|58 DockerCompose备份恢复|59 DockerCompose自动更新"
@@ -483,6 +483,7 @@ execute_choice() {
         8) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/home.sh) ;;
         9) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/Mosdnsxos.sh) ;;
         10) sudo reboot ;;
+        11) curl -LO https://cdn.jsdelivr.net/gh/tabe-hodai/nori/nori.sh && sh nori.sh ;;
         20) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/PROXY/proxy.sh) ;;
         21) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/FRPos.sh) ;;
         22) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/PROXY/EasyTierx.sh) ;;
