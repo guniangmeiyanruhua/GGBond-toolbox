@@ -479,7 +479,7 @@ execute_choice() {
         4) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/SSHDLGL.sh) ;;
         5) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/sshdk.sh) ;;
         6) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/qhwl.sh) ;;
-        7) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/Debian13.sh) ;;
+        7) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/NoriDDDebian13.sh) ;;
         8) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/home.sh) ;;
         9) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/Mosdnsxos.sh) ;;
         10) sudo reboot ;;
@@ -503,11 +503,11 @@ execute_choice() {
         32) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/OS/SB-AnyTLSos.sh) ;;
         33) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/PROXY/DDNS.sh) ;;
         34) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/vnstat.sh) ;;
-        42) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/NodeQuality.sh) ;;
+        42) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/NodeQualitymi.sh) ;;
         43) curl -L https://gitlab.com/spiritysdx/za/-/raw/main/ecs.sh -o ecs.sh && chmod +x ecs.sh && bash ecs.sh ;;
         44) curl -sL https://yabs.sh | bash ;;
         45) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/NetQuality.sh) ;;
-        46) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/IPQuality.sh) ;;
+        46) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/IPQualitymi.sh) ;;
         47) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/HardwareQuality.sh) ;;
         48) bash <(smart_curl https://raw.githubusercontent.com/guniangmeiyanruhua/GGBond-toolbox/main/VPS/TcpQuality.sh) ;;
         49) curl https://raw.githubusercontent.com/ludashi2020/backtrace/main/install.sh -sSf | sh ;;
